@@ -1,0 +1,2019 @@
+{
+  "_comment": "Workplace phrasebook. Looked up before machine translation. verified=false means not yet reviewed by a native speaker.",
+  "languages": {
+    "en": "English",
+    "ar": "العربية",
+    "ur": "اردو",
+    "hi": "हिन्दी",
+    "bn": "বাংলা"
+  },
+  "phrases": [
+    {
+      "cat": "safety",
+      "en": "Danger",
+      "ar": "خطر",
+      "ur": "خطرہ",
+      "hi": "खतरा",
+      "bn": "বিপদ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Warning",
+      "ar": "تحذير",
+      "ur": "انتباہ",
+      "hi": "चेतावनी",
+      "bn": "সতর্কতা",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Caution",
+      "ar": "تنبيه",
+      "ur": "احتیاط",
+      "hi": "सावधानी",
+      "bn": "সাবধান",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "High voltage",
+      "ar": "جهد عالٍ",
+      "ur": "ہائی وولٹیج",
+      "hi": "हाई वोल्टेज",
+      "bn": "হাই ভোল্টেজ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Flammable",
+      "ar": "مادة قابلة للاشتعال",
+      "ur": "آتش گیر",
+      "hi": "ज्वलनशील",
+      "bn": "দাহ্য পদার্থ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Toxic",
+      "ar": "سام",
+      "ur": "زہریلا",
+      "hi": "ज़हरीला",
+      "bn": "বিষাক্ত",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Corrosive",
+      "ar": "مادة أكّالة",
+      "ur": "تیزابی مادہ",
+      "hi": "संक्षारक",
+      "bn": "ক্ষয়কারী",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Explosive",
+      "ar": "مواد متفجرة",
+      "ur": "دھماکہ خیز",
+      "hi": "विस्फोटक",
+      "bn": "বিস্ফোরক",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear a helmet",
+      "ar": "يُرجى ارتداء الخوذة",
+      "ur": "ہیلمٹ پہنیں",
+      "hi": "हेलमेट पहनें",
+      "bn": "হেলমেট পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear gloves",
+      "ar": "يُرجى ارتداء القفازات",
+      "ur": "دستانے پہنیں",
+      "hi": "दस्ताने पहनें",
+      "bn": "গ্লাভস পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear safety goggles",
+      "ar": "يُرجى ارتداء نظارات السلامة",
+      "ur": "حفاظتی چشمہ پہنیں",
+      "hi": "सुरक्षा चश्मा पहनें",
+      "bn": "সেফটি গগলস পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear a mask",
+      "ar": "يُرجى ارتداء الكمامة",
+      "ur": "ماسک پہنیں",
+      "hi": "मास्क पहनें",
+      "bn": "মাস্ক পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear safety shoes",
+      "ar": "يُرجى ارتداء حذاء السلامة",
+      "ur": "حفاظتی جوتے پہنیں",
+      "hi": "सेफ्टी जूते पहनें",
+      "bn": "সেফটি জুতা পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear a safety harness",
+      "ar": "يُرجى ارتداء حزام الأمان للسقوط",
+      "ur": "سیفٹی ہارنس پہنیں",
+      "hi": "सेफ्टी हार्नेस पहनें",
+      "bn": "সেফটি হারনেস পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear ear protection",
+      "ar": "يُرجى ارتداء واقي الأذن",
+      "ur": "کانوں کی حفاظت کا سامان پہنیں",
+      "hi": "कान की सुरक्षा पहनें",
+      "bn": "কানের সুরক্ষা পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear a safety vest",
+      "ar": "يُرجى ارتداء سترة السلامة",
+      "ur": "سیفٹی جیکٹ پہنیں",
+      "hi": "सेफ्टी जैकेट पहनें",
+      "bn": "সেফটি ভেস্ট পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wear protective clothing",
+      "ar": "يُرجى ارتداء ملابس واقية",
+      "ur": "حفاظتی لباس پہنیں",
+      "hi": "सुरक्षा कपड़े पहनें",
+      "bn": "সুরক্ষা পোশাক পরুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "No smoking",
+      "ar": "ممنوع التدخين",
+      "ur": "سگریٹ نوشی منع ہے",
+      "hi": "धूम्रपान निषेध",
+      "bn": "ধূমপান নিষেধ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "No entry",
+      "ar": "ممنوع الدخول",
+      "ur": "داخلہ منع ہے",
+      "hi": "प्रवेश निषेध",
+      "bn": "প্রবেশ নিষেধ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Authorized personnel only",
+      "ar": "للمصرح لهم فقط",
+      "ur": "صرف مجاز افراد کے لیے",
+      "hi": "केवल अधिकृत व्यक्तियों के लिए",
+      "bn": "শুধুমাত্র অনুমোদিত ব্যক্তিদের জন্য",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Emergency exit",
+      "ar": "مخرج طوارئ",
+      "ur": "ایمرجنسی ایگزٹ",
+      "hi": "इमरजेंसी एग्ज़िट",
+      "bn": "ইমার্জেন্সি এক্সিট",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Fire extinguisher",
+      "ar": "طفاية حريق",
+      "ur": "آگ بجھانے کا آلہ",
+      "hi": "अग्निशामक यंत्र",
+      "bn": "অগ্নিনির্বাপক যন্ত্র",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Assembly point",
+      "ar": "نقطة التجمع",
+      "ur": "اجتماع کی جگہ",
+      "hi": "असेंबली पॉइंट",
+      "bn": "অ্যাসেম্বলি পয়েন্ট",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "First aid",
+      "ar": "إسعافات أولية",
+      "ur": "ابتدائی طبی امداد",
+      "hi": "प्राथमिक चिकित्सा",
+      "bn": "প্রাথমিক চিকিৎসা",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Slippery floor",
+      "ar": "أرضية زلقة",
+      "ur": "پھسلن والا فرش",
+      "hi": "फिसलन भरा फर्श",
+      "bn": "পিচ্ছিল মেঝে",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wet floor",
+      "ar": "أرضية مبللة",
+      "ur": "گیلا فرش",
+      "hi": "गीला फर्श",
+      "bn": "ভেজা মেঝে",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Keep away",
+      "ar": "ابتعد",
+      "ur": "دور رہیں",
+      "hi": "दूर रहें",
+      "bn": "দূরে থাকুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Do not touch",
+      "ar": "ممنوع اللمس",
+      "ur": "ہاتھ نہ لگائیں",
+      "hi": "छूना मना है",
+      "bn": "স্পর্শ করবেন না",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Mind your head",
+      "ar": "احذر على رأسك",
+      "ur": "سر بچائیں",
+      "hi": "सिर बचाएं",
+      "bn": "মাথা সাবধান",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Mind the step",
+      "ar": "انتبه للدرجة",
+      "ur": "سیڑھی سے خبردار",
+      "hi": "सीढ़ी से सावधान",
+      "bn": "সিঁড়ির ধাপে সাবধান",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Falling objects",
+      "ar": "خطر سقوط الأجسام",
+      "ur": "اشیاء گرنے کا خطرہ",
+      "hi": "ऊपर से सामान गिरने का खतरा",
+      "bn": "বস্তু পড়ার ঝুঁকি",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Heavy load",
+      "ar": "حمولة ثقيلة",
+      "ur": "بھاری وزن",
+      "hi": "भारी सामान",
+      "bn": "ভারী মাল",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Forklift area",
+      "ar": "منطقة الرافعة الشوكية",
+      "ur": "فورک لفٹ ایریا",
+      "hi": "फोर्कलिफ्ट क्षेत्र",
+      "bn": "ফর্কলিফট এলাকা",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Men at work",
+      "ar": "أعمال جارية",
+      "ur": "کام جاری ہے",
+      "hi": "काम चालू है",
+      "bn": "কাজ চলছে",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Stop",
+      "ar": "قف",
+      "ur": "رکیں",
+      "hi": "रुकें",
+      "bn": "থামুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Slow down",
+      "ar": "خفف السرعة",
+      "ur": "رفتار کم کریں",
+      "hi": "धीरे चलें",
+      "bn": "গতি কমান",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Keep clear",
+      "ar": "أبقِ المكان خالياً",
+      "ur": "راستہ خالی رکھیں",
+      "hi": "रास्ता खाली रखें",
+      "bn": "পথ খালি রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Do not block",
+      "ar": "لا تسد الطريق",
+      "ur": "راستہ بند نہ کریں",
+      "hi": "रास्ता न रोकें",
+      "bn": "পথ আটকাবেন না",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Out of order",
+      "ar": "معطل",
+      "ur": "خراب ہے",
+      "hi": "खराब है",
+      "bn": "নষ্ট আছে",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Do not operate",
+      "ar": "ممنوع التشغيل",
+      "ur": "چلانا منع ہے",
+      "hi": "चलाना मना है",
+      "bn": "চালানো নিষেধ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Under maintenance",
+      "ar": "تحت الصيانة",
+      "ur": "مرمت کا کام جاری ہے",
+      "hi": "मरम्मत जारी है",
+      "bn": "মেরামত চলছে",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Hot surface",
+      "ar": "سطح ساخنة",
+      "ur": "گرم سطح",
+      "hi": "गरम सतह",
+      "bn": "গরম তল",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Sharp edges",
+      "ar": "حواف حادة",
+      "ur": "تیز دھار کنارے",
+      "hi": "तेज़ धार वाले किनारे",
+      "bn": "ধারালো কিনারা",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Eye wash station",
+      "ar": "محطة غسل العيون",
+      "ur": "آنکھ دھونے کا اسٹیشن",
+      "hi": "आंख धोने का स्टेशन",
+      "bn": "চোখ ধোয়ার স্টেশন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Wash hands",
+      "ar": "اغسل يديك",
+      "ur": "ہاتھ دھوئیں",
+      "hi": "हाथ धोएं",
+      "bn": "হাত ধুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Keep door closed",
+      "ar": "أبقِ الباب مغلقاً",
+      "ur": "دروازہ بند رکھیں",
+      "hi": "दरवाज़ा बंद रखें",
+      "bn": "দরজা বন্ধ রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Fire alarm",
+      "ar": "إنذار الحريق",
+      "ur": "فائر الارم",
+      "hi": "फायर अलार्म",
+      "bn": "ফায়ার অ্যালার্ম",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "In case of fire use stairs",
+      "ar": "عند الحريق استخدم الدرج",
+      "ur": "آگ لگنے پر سیڑھیاں استعمال کریں",
+      "hi": "आग लगने पर सीढ़ियों का उपयोग करें",
+      "bn": "আগুন লাগলে সিঁড়ি ব্যবহার করুন",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Do not use elevator",
+      "ar": "ممنوع استخدام المصعد",
+      "ur": "لفٹ استعمال نہ کریں",
+      "hi": "लिफ्ट का उपयोग न करें",
+      "bn": "লিফট ব্যবহার করবেন না",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Chemicals",
+      "ar": "مواد كيميائية",
+      "ur": "کیمیکل",
+      "hi": "केमिकल",
+      "bn": "কেমিক্যাল",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Gas cylinder",
+      "ar": "أسطوانة غاز",
+      "ur": "گیس سلنڈر",
+      "hi": "गैस सिलेंडर",
+      "bn": "গ্যাস সিলিন্ডার",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Danger of death",
+      "ar": "خطر الموت",
+      "ur": "جان کو خطرہ",
+      "hi": "जान का खतरा",
+      "bn": "জীবনের ঝুঁকি",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Electric shock hazard",
+      "ar": "خطر صعق كهربائي",
+      "ur": "بجلی کے جھٹکے کا خطرہ",
+      "hi": "बिजली के झटके का खतरा",
+      "bn": "বিদ্যুতের শকের ঝুঁকি",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Confined space",
+      "ar": "حيز مغلق",
+      "ur": "تنگ بند جگہ",
+      "hi": "बंद सीमित स्थान",
+      "bn": "বদ্ধ স্থান",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Emergency stop",
+      "ar": "إيقاف الطوارئ",
+      "ur": "ایمرجنسی اسٹاپ",
+      "hi": "इमरजेंसी स्टॉप",
+      "bn": "ইমার্জেন্সি স্টপ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Fire exit",
+      "ar": "مخرج الحريق",
+      "ur": "آگ سے نکلنے کا راستہ",
+      "hi": "आग से निकासी द्वार",
+      "bn": "অগ্নি নির্গমন পথ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Do not run",
+      "ar": "ممنوع الجري",
+      "ur": "بھاگنا منع ہے",
+      "hi": "दौड़ना मना है",
+      "bn": "দৌড়াবেন না",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "No naked flame",
+      "ar": "ممنوع اللهب المكشوف",
+      "ur": "کھلی آگ منع ہے",
+      "hi": "खुली आग मना है",
+      "bn": "খোলা আগুন নিষেধ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Mobile phones prohibited",
+      "ar": "ممنوع استخدام الهاتف المحمول",
+      "ur": "موبائل فون کا استعمال منع ہے",
+      "hi": "मोबाइल फोन का उपयोग मना है",
+      "bn": "মোবাইল ফোন ব্যবহার নিষেধ",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Pedestrian walkway",
+      "ar": "ممر المشاة",
+      "ur": "پیدل چلنے والوں کا راستہ",
+      "hi": "पैदल यात्रियों का रास्ता",
+      "bn": "পথচারীদের রাস্তা",
+      "verified": false
+    },
+    {
+      "cat": "safety",
+      "en": "Fasten seat belt",
+      "ar": "اربط حزام الأمان",
+      "ur": "سیٹ بیلٹ باندھیں",
+      "hi": "सीट बेल्ट बांधें",
+      "bn": "সিট বেল্ট বাঁধুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Start",
+      "ar": "ابدأ",
+      "ur": "شروع کریں",
+      "hi": "शुरू करें",
+      "bn": "শুরু করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "On",
+      "ar": "تشغيل",
+      "ur": "آن",
+      "hi": "चालू",
+      "bn": "চালু",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Off",
+      "ar": "إيقاف",
+      "ur": "آف",
+      "hi": "बंद",
+      "bn": "বন্ধ",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Stop machine",
+      "ar": "أوقف الجهاز",
+      "ur": "مشین بند کریں",
+      "hi": "मशीन बंद करें",
+      "bn": "মেশিন বন্ধ করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Push",
+      "ar": "ادفع",
+      "ur": "دھکیلیں",
+      "hi": "धक्का दें",
+      "bn": "ঠেলুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Pull",
+      "ar": "اسحب",
+      "ur": "کھینچیں",
+      "hi": "खींचें",
+      "bn": "টানুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Open",
+      "ar": "افتح",
+      "ur": "کھولیں",
+      "hi": "खोलें",
+      "bn": "খুলুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Close",
+      "ar": "أغلق",
+      "ur": "بند کریں",
+      "hi": "बंद करें",
+      "bn": "বন্ধ করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Lift",
+      "ar": "ارفع",
+      "ur": "اٹھائیں",
+      "hi": "उठाएं",
+      "bn": "তুলুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Load",
+      "ar": "حمّل",
+      "ur": "لوڈ کریں",
+      "hi": "लोड करें",
+      "bn": "লোড করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Unload",
+      "ar": "أنزل الحمولة",
+      "ur": "ان لوڈ کریں",
+      "hi": "अनलोड करें",
+      "bn": "আনলোড করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Storage",
+      "ar": "مخزن",
+      "ur": "اسٹور",
+      "hi": "स्टोर",
+      "bn": "স্টোর",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Warehouse",
+      "ar": "مستودع",
+      "ur": "گودام",
+      "hi": "गोदाम",
+      "bn": "গুদাম",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Loading area",
+      "ar": "منطقة التحميل",
+      "ur": "لوڈنگ ایریا",
+      "hi": "लोडिंग क्षेत्र",
+      "bn": "লোডিং এলাকা",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Unloading area",
+      "ar": "منطقة التفريغ",
+      "ur": "ان لوڈنگ ایریا",
+      "hi": "अनलोडिंग क्षेत्र",
+      "bn": "আনলোডিং এলাকা",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Break time",
+      "ar": "وقت الاستراحة",
+      "ur": "آرام کا وقت",
+      "hi": "आराम का समय",
+      "bn": "বিরতির সময়",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Working hours",
+      "ar": "ساعات العمل",
+      "ur": "کام کے اوقات",
+      "hi": "काम के घंटे",
+      "bn": "কাজের সময়",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Overtime",
+      "ar": "عمل إضافي",
+      "ur": "اوور ٹائم",
+      "hi": "ओवरटाइम",
+      "bn": "ওভারটাইম",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Shift",
+      "ar": "وردية",
+      "ur": "شفٹ",
+      "hi": "शिफ्ट",
+      "bn": "শিফট",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Day shift",
+      "ar": "وردية نهارية",
+      "ur": "ڈے شفٹ",
+      "hi": "डे शिफ्ट",
+      "bn": "ডে শিফট",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Night shift",
+      "ar": "وردية ليلية",
+      "ur": "نائٹ شفٹ",
+      "hi": "नाइट शिफ्ट",
+      "bn": "নাইট শিফট",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Supervisor",
+      "ar": "مشرف",
+      "ur": "سپروائزر",
+      "hi": "सुपरवाइज़र",
+      "bn": "সুপারভাইজার",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Manager",
+      "ar": "مدير",
+      "ur": "مینیجر",
+      "hi": "मैनेजर",
+      "bn": "ম্যানেজার",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Office",
+      "ar": "مكتب",
+      "ur": "دفتر",
+      "hi": "ऑफिस",
+      "bn": "অফিস",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Reception",
+      "ar": "الاستقبال",
+      "ur": "ریسیپشن",
+      "hi": "रिसेप्शन",
+      "bn": "রিসেপশন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Staff only",
+      "ar": "للموظفين فقط",
+      "ur": "صرف عملے کے لیے",
+      "hi": "केवल स्टाफ के लिए",
+      "bn": "শুধুমাত্র স্টাফদের জন্য",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Tools",
+      "ar": "أدوات",
+      "ur": "اوزار",
+      "hi": "औज़ार",
+      "bn": "যন্ত্রপাতি",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Keep clean",
+      "ar": "حافظ على النظافة",
+      "ur": "صفائی رکھیں",
+      "hi": "सफाई रखें",
+      "bn": "পরিষ্কার রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Throw rubbish here",
+      "ar": "ارمِ النفايات هنا",
+      "ur": "کچرا یہاں ڈالیں",
+      "hi": "कचरा यहां डालें",
+      "bn": "ময়লা এখানে ফেলুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Recycle",
+      "ar": "إعادة التدوير",
+      "ur": "ری سائیکل",
+      "hi": "रीसाइकल",
+      "bn": "রিসাইকেল",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Return to store",
+      "ar": "أعده إلى المخزن",
+      "ur": "اسٹور میں واپس کریں",
+      "hi": "स्टोर में वापस रखें",
+      "bn": "স্টোরে ফেরত দিন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Fragile",
+      "ar": "قابل للكسر",
+      "ur": "نازک",
+      "hi": "नाज़ुक",
+      "bn": "ভঙ্গুর",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "This side up",
+      "ar": "هذا الجانب لأعلى",
+      "ur": "یہ طرف اوپر",
+      "hi": "यह तरफ ऊपर",
+      "bn": "এই দিক উপরে",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Handle with care",
+      "ar": "تعامل بحذر",
+      "ur": "احتیاط سے سنبھالیں",
+      "hi": "सावधानी से संभालें",
+      "bn": "সাবধানে নাড়াচাড়া করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Keep dry",
+      "ar": "حافظ على جفافه",
+      "ur": "خشک رکھیں",
+      "hi": "सूखा रखें",
+      "bn": "শুকনো রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Do not stack",
+      "ar": "ممنوع التكديس",
+      "ur": "اوپر نہ رکھیں",
+      "hi": "ऊपर न रखें",
+      "bn": "স্তূপ করবেন না",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Maximum load",
+      "ar": "الحمولة القصوى",
+      "ur": "زیادہ سے زیادہ وزن",
+      "hi": "अधिकतम भार",
+      "bn": "সর্বোচ্চ ভার",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Weight",
+      "ar": "الوزن",
+      "ur": "وزن",
+      "hi": "वज़न",
+      "bn": "ওজন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Clock in",
+      "ar": "تسجيل الحضور",
+      "ur": "حاضری لگائیں",
+      "hi": "हाज़िरी लगाएं",
+      "bn": "হাজিরা দিন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Clock out",
+      "ar": "تسجيل الانصراف",
+      "ur": "جاتے وقت حاضری لگائیں",
+      "hi": "जाते समय हाज़िरी लगाएं",
+      "bn": "যাওয়ার সময় হাজিরা দিন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Attendance",
+      "ar": "الحضور",
+      "ur": "حاضری",
+      "hi": "हाज़िरी",
+      "bn": "হাজিরা",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Leave",
+      "ar": "إجازة",
+      "ur": "چھٹی",
+      "hi": "छुट्टी",
+      "bn": "ছুটি",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Day off",
+      "ar": "يوم راحة",
+      "ur": "چھٹی کا دن",
+      "hi": "छुट्टी का दिन",
+      "bn": "ছুটির দিন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Safety instructions",
+      "ar": "تعليمات السلامة",
+      "ur": "حفاظتی ہدایات",
+      "hi": "सुरक्षा निर्देश",
+      "bn": "নিরাপত্তা নির্দেশনা",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Read instructions before use",
+      "ar": "اقرأ التعليمات قبل الاستخدام",
+      "ur": "استعمال سے پہلے ہدایات پڑھیں",
+      "hi": "उपयोग से पहले निर्देश पढ़ें",
+      "bn": "ব্যবহারের আগে নির্দেশনা পড়ুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Report to supervisor",
+      "ar": "أبلغ المشرف",
+      "ur": "سپروائزر کو بتائیں",
+      "hi": "सुपरवाइज़र को बताएं",
+      "bn": "সুপারভাইজারকে জানান",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Work permit required",
+      "ar": "مطلوب تصريح عمل",
+      "ur": "ورک پرمٹ ضروری ہے",
+      "hi": "वर्क परमिट ज़रूरी है",
+      "bn": "ওয়ার্ক পারমিট প্রয়োজন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Switch off when not in use",
+      "ar": "أطفئ عند عدم الاستخدام",
+      "ur": "استعمال میں نہ ہو تو بند کریں",
+      "hi": "उपयोग न हो तो बंद करें",
+      "bn": "ব্যবহার না করলে বন্ধ করুন",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Conveyor belt",
+      "ar": "سير ناقل",
+      "ur": "کنویئر بیلٹ",
+      "hi": "कन्वेयर बेल्ट",
+      "bn": "কনভেয়ার বেল্ট",
+      "verified": false
+    },
+    {
+      "cat": "work",
+      "en": "Pallet",
+      "ar": "منصة نقالة",
+      "ur": "پیلیٹ",
+      "hi": "पैलेट",
+      "bn": "প্যালেট",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Bleach",
+      "ar": "مبيّض",
+      "ur": "بلیچ",
+      "hi": "ब्लीच",
+      "bn": "ব্লিচ",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Detergent",
+      "ar": "منظف",
+      "ur": "ڈٹرجنٹ",
+      "hi": "डिटर्जेंट",
+      "bn": "ডিটারজেন্ট",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Disinfectant",
+      "ar": "مطهّر",
+      "ur": "جراثیم کش",
+      "hi": "कीटाणुनाशक",
+      "bn": "জীবাণুনাশক",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Do not mix with other chemicals",
+      "ar": "لا تخلطه مع مواد كيميائية أخرى",
+      "ur": "دوسرے کیمیکلز کے ساتھ نہ ملائیں",
+      "hi": "अन्य केमिकल के साथ न मिलाएं",
+      "bn": "অন্য কেমিক্যালের সাথে মেশাবেন না",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Dilute before use",
+      "ar": "خفف قبل الاستخدام",
+      "ur": "استعمال سے پہلے پتلا کریں",
+      "hi": "उपयोग से पहले पतला करें",
+      "bn": "ব্যবহারের আগে পাতলা করুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Rinse with water",
+      "ar": "اشطف بالماء",
+      "ur": "پانی سے دھوئیں",
+      "hi": "पानी से धोएं",
+      "bn": "পানি দিয়ে ধুয়ে ফেলুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Keep out of reach of children",
+      "ar": "يُحفظ بعيداً عن متناول الأطفال",
+      "ur": "بچوں کی پہنچ سے دور رکھیں",
+      "hi": "बच्चों की पहुंच से दूर रखें",
+      "bn": "শিশুদের নাগালের বাইরে রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "For external use only",
+      "ar": "للاستخدام الخارجي فقط",
+      "ur": "صرف بیرونی استعمال کے لیے",
+      "hi": "केवल बाहरी उपयोग के लिए",
+      "bn": "শুধুমাত্র বাহ্যিক ব্যবহারের জন্য",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Do not swallow",
+      "ar": "لا يُبتلع",
+      "ur": "نگلیں نہیں",
+      "hi": "निगलें नहीं",
+      "bn": "গিলবেন না",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Avoid contact with eyes",
+      "ar": "تجنب ملامسة العينين",
+      "ur": "آنکھوں سے بچائیں",
+      "hi": "आंखों के संपर्क से बचें",
+      "bn": "চোখের সংস্পর্শ এড়িয়ে চলুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "If swallowed seek medical advice",
+      "ar": "عند البلع استشر الطبيب فوراً",
+      "ur": "نگل لیں تو فوراً ڈاکٹر سے رجوع کریں",
+      "hi": "निगलने पर तुरंत डॉक्टर से मिलें",
+      "bn": "গিলে ফেললে সাথে সাথে ডাক্তার দেখান",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Store in a cool dry place",
+      "ar": "يُحفظ في مكان بارد وجاف",
+      "ur": "ٹھنڈی خشک جگہ پر رکھیں",
+      "hi": "ठंडी सूखी जगह पर रखें",
+      "bn": "ঠান্ডা শুকনো জায়গায় রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Use gloves",
+      "ar": "استخدم القفازات",
+      "ur": "دستانے استعمال کریں",
+      "hi": "दस्ताने का उपयोग करें",
+      "bn": "গ্লাভস ব্যবহার করুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Ventilate the area",
+      "ar": "قم بتهوية المكان",
+      "ur": "جگہ کو ہوادار رکھیں",
+      "hi": "जगह में हवा आने दें",
+      "bn": "জায়গায় বাতাস চলাচলের ব্যবস্থা করুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Irritant",
+      "ar": "مهيّج",
+      "ur": "جلن پیدا کرنے والا",
+      "hi": "जलन पैदा करने वाला",
+      "bn": "জ্বালাকারী",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Harmful if inhaled",
+      "ar": "ضار عند الاستنشاق",
+      "ur": "سانس کے ذریعے نقصان دہ",
+      "hi": "सांस के साथ लेने पर हानिकारक",
+      "bn": "শ্বাসের সাথে নিলে ক্ষতিকর",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Avoid contact with skin",
+      "ar": "تجنب ملامسة الجلد",
+      "ur": "جلد سے بچائیں",
+      "hi": "त्वचा के संपर्क से बचें",
+      "bn": "ত্বকের সংস্পর্শ এড়িয়ে চলুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Wash with plenty of water",
+      "ar": "اغسل بكمية وفيرة من الماء",
+      "ur": "کافی پانی سے دھوئیں",
+      "hi": "खूब पानी से धोएं",
+      "bn": "প্রচুর পানি দিয়ে ধুয়ে ফেলুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Keep container tightly closed",
+      "ar": "أبقِ العبوة محكمة الإغلاق",
+      "ur": "برتن کو اچھی طرح بند رکھیں",
+      "hi": "डिब्बा कसकर बंद रखें",
+      "bn": "পাত্র শক্ত করে বন্ধ রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Floor cleaner",
+      "ar": "منظف أرضيات",
+      "ur": "فرش صاف کرنے والا",
+      "hi": "फर्श क्लीनर",
+      "bn": "ফ্লোর ক্লিনার",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Glass cleaner",
+      "ar": "منظف زجاج",
+      "ur": "شیشہ صاف کرنے والا",
+      "hi": "कांच क्लीनर",
+      "bn": "কাচ পরিষ্কারক",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Hand soap",
+      "ar": "صابون اليدين",
+      "ur": "ہینڈ سوپ",
+      "hi": "हैंड सोप",
+      "bn": "হ্যান্ড সোপ",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Sanitizer",
+      "ar": "معقم",
+      "ur": "سینیٹائزر",
+      "hi": "सैनिटाइज़र",
+      "bn": "স্যানিটাইজার",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Do not inhale",
+      "ar": "لا تستنشق",
+      "ur": "سانس میں نہ لیں",
+      "hi": "सांस में न लें",
+      "bn": "শ্বাসের সাথে নেবেন না",
+      "verified": false
+    },
+    {
+      "cat": "chemicals_cleaning",
+      "en": "Use only in ventilated areas",
+      "ar": "يُستخدم في أماكن جيدة التهوية فقط",
+      "ur": "صرف ہوادار جگہ پر استعمال کریں",
+      "hi": "केवल हवादार जगह पर उपयोग करें",
+      "bn": "শুধুমাত্র বাতাস চলাচলকারী জায়গায় ব্যবহার করুন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Expiry date",
+      "ar": "تاريخ الانتهاء",
+      "ur": "میعاد ختم ہونے کی تاریخ",
+      "hi": "समाप्ति तिथि",
+      "bn": "মেয়াদ শেষের তারিখ",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Production date",
+      "ar": "تاريخ الإنتاج",
+      "ur": "تیاری کی تاریخ",
+      "hi": "निर्माण तिथि",
+      "bn": "উৎপাদনের তারিখ",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Best before",
+      "ar": "يفضل استهلاكه قبل",
+      "ur": "اس تاریخ سے پہلے استعمال کریں",
+      "hi": "इस तारीख से पहले उपयोग करें",
+      "bn": "এই তারিখের আগে ব্যবহার করুন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Keep refrigerated",
+      "ar": "يُحفظ مبرداً",
+      "ur": "فرج میں رکھیں",
+      "hi": "फ्रिज में रखें",
+      "bn": "ফ্রিজে রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Keep frozen",
+      "ar": "يُحفظ مجمداً",
+      "ur": "فریزر میں رکھیں",
+      "hi": "फ्रीज़र में रखें",
+      "bn": "ফ্রিজারে রাখুন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Halal",
+      "ar": "حلال",
+      "ur": "حلال",
+      "hi": "हलाल",
+      "bn": "হালাল",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Contains pork",
+      "ar": "يحتوي على لحم الخنزير",
+      "ur": "سور کا گوشت شامل ہے",
+      "hi": "सूअर का मांस है",
+      "bn": "শূকরের মাংস আছে",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Contains alcohol",
+      "ar": "يحتوي على كحول",
+      "ur": "الکحل شامل ہے",
+      "hi": "इसमें अल्कोहल है",
+      "bn": "অ্যালকোহল আছে",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Vegetarian",
+      "ar": "نباتي",
+      "ur": "ویجیٹیرین",
+      "hi": "शाकाहारी",
+      "bn": "নিরামিষ",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Wash hands before work",
+      "ar": "اغسل يديك قبل العمل",
+      "ur": "کام سے پہلے ہاتھ دھوئیں",
+      "hi": "काम से पहले हाथ धोएं",
+      "bn": "কাজের আগে হাত ধুন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Raw meat",
+      "ar": "لحم نيء",
+      "ur": "کچا گوشت",
+      "hi": "कच्चा मांस",
+      "bn": "কাঁচা মাংস",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Cooked food",
+      "ar": "طعام مطبوخ",
+      "ur": "پکا ہوا کھانا",
+      "hi": "पका हुआ खाना",
+      "bn": "রান্না করা খাবার",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Allergens",
+      "ar": "مسببات الحساسية",
+      "ur": "الرجی پیدا کرنے والے اجزا",
+      "hi": "एलर्जी पैदा करने वाले तत्व",
+      "bn": "অ্যালার্জি সৃষ্টিকারী উপাদান",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Contains nuts",
+      "ar": "يحتوي على مكسرات",
+      "ur": "گری دار میوے شامل ہیں",
+      "hi": "इसमें मेवे हैं",
+      "bn": "বাদাম আছে",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Gluten free",
+      "ar": "خالٍ من الغلوتين",
+      "ur": "گلوٹین سے پاک",
+      "hi": "ग्लूटेन मुक्त",
+      "bn": "গ্লুটেন মুক্ত",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Sugar free",
+      "ar": "خالٍ من السكر",
+      "ur": "چینی کے بغیر",
+      "hi": "चीनी रहित",
+      "bn": "চিনিমুক্ত",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Ingredients",
+      "ar": "المكونات",
+      "ur": "اجزاء",
+      "hi": "सामग्री",
+      "bn": "উপাদান",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Do not refreeze",
+      "ar": "لا تعد تجميده",
+      "ur": "دوبارہ منجمد نہ کریں",
+      "hi": "दोबारा न जमाएं",
+      "bn": "আবার ফ্রিজ করবেন না",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Wash vegetables before use",
+      "ar": "اغسل الخضار قبل الاستخدام",
+      "ur": "سبزیاں استعمال سے پہلے دھوئیں",
+      "hi": "उपयोग से पहले सब्ज़ियां धोएं",
+      "bn": "ব্যবহারের আগে সবজি ধুয়ে নিন",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Hot food",
+      "ar": "طعام ساخن",
+      "ur": "گرم کھانا",
+      "hi": "गरम खाना",
+      "bn": "গরম খাবার",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Cold food",
+      "ar": "طعام بارد",
+      "ur": "ٹھنڈا کھانا",
+      "hi": "ठंडा खाना",
+      "bn": "ঠান্ডা খাবার",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Drinking water",
+      "ar": "مياه الشرب",
+      "ur": "پینے کا پانی",
+      "hi": "पीने का पानी",
+      "bn": "খাবার পানি",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Not drinking water",
+      "ar": "ماء غير صالح للشرب",
+      "ur": "پینے کا پانی نہیں",
+      "hi": "पीने का पानी नहीं है",
+      "bn": "পানযোগ্য নয়",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Contains milk",
+      "ar": "يحتوي على حليب",
+      "ur": "دودھ شامل ہے",
+      "hi": "इसमें दूध है",
+      "bn": "দুধ আছে",
+      "verified": false
+    },
+    {
+      "cat": "food_kitchen",
+      "en": "Contains eggs",
+      "ar": "يحتوي على بيض",
+      "ur": "انڈے شامل ہیں",
+      "hi": "इसमें अंडे हैं",
+      "bn": "ডিম আছে",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Entrance",
+      "ar": "مدخل",
+      "ur": "داخلی راستہ",
+      "hi": "प्रवेश द्वार",
+      "bn": "প্রবেশপথ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Exit",
+      "ar": "مخرج",
+      "ur": "باہر جانے کا راستہ",
+      "hi": "निकास",
+      "bn": "বাহির পথ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Toilet",
+      "ar": "دورة مياه",
+      "ur": "ٹوائلٹ",
+      "hi": "टॉयलेट",
+      "bn": "টয়লেট",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Men",
+      "ar": "رجال",
+      "ur": "مرد",
+      "hi": "पुरुष",
+      "bn": "পুরুষ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Women",
+      "ar": "نساء",
+      "ur": "خواتین",
+      "hi": "महिलाएं",
+      "bn": "মহিলা",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Prayer room",
+      "ar": "مصلى",
+      "ur": "نماز کا کمرہ",
+      "hi": "नमाज़ कक्ष",
+      "bn": "নামাজের ঘর",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Mosque",
+      "ar": "مسجد",
+      "ur": "مسجد",
+      "hi": "मस्जिद",
+      "bn": "মসজিদ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Parking",
+      "ar": "موقف سيارات",
+      "ur": "پارکنگ",
+      "hi": "पार्किंग",
+      "bn": "পার্কিং",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Bus stop",
+      "ar": "موقف الحافلات",
+      "ur": "بس اسٹاپ",
+      "hi": "बस स्टॉप",
+      "bn": "বাস স্টপ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Pick-up point",
+      "ar": "نقطة الاستلام",
+      "ur": "پک اپ پوائنٹ",
+      "hi": "पिक-अप पॉइंट",
+      "bn": "পিক-আপ পয়েন্ট",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Gate",
+      "ar": "بوابة",
+      "ur": "گیٹ",
+      "hi": "गेट",
+      "bn": "গেট",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Clinic",
+      "ar": "عيادة",
+      "ur": "کلینک",
+      "hi": "क्लिनिक",
+      "bn": "ক্লিনিক",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Hospital",
+      "ar": "مستشفى",
+      "ur": "ہسپتال",
+      "hi": "अस्पताल",
+      "bn": "হাসপাতাল",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Pharmacy",
+      "ar": "صيدلية",
+      "ur": "فارمیسی",
+      "hi": "फार्मेसी",
+      "bn": "ফার্মেসি",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Police",
+      "ar": "شرطة",
+      "ur": "پولیس",
+      "hi": "पुलिस",
+      "bn": "পুলিশ",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Room",
+      "ar": "غرفة",
+      "ur": "کمرہ",
+      "hi": "कमरा",
+      "bn": "রুম",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Floor",
+      "ar": "طابق",
+      "ur": "منزل",
+      "hi": "मंज़िल",
+      "bn": "তলা",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Accommodation",
+      "ar": "سكن",
+      "ur": "رہائش",
+      "hi": "रहने की जगह",
+      "bn": "থাকার জায়গা",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Laundry",
+      "ar": "مغسلة",
+      "ur": "لانڈری",
+      "hi": "लॉन्ड्री",
+      "bn": "লন্ড্রি",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Kitchen",
+      "ar": "مطبخ",
+      "ur": "کچن",
+      "hi": "रसोई",
+      "bn": "রান্নাঘর",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Dining hall",
+      "ar": "قاعة الطعام",
+      "ur": "کھانے کا ہال",
+      "hi": "भोजन कक्ष",
+      "bn": "খাবার ঘর",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Elevator",
+      "ar": "مصعد",
+      "ur": "لفٹ",
+      "hi": "लिफ्ट",
+      "bn": "লিফট",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Stairs",
+      "ar": "درج",
+      "ur": "سیڑھیاں",
+      "hi": "सीढ़ियां",
+      "bn": "সিঁড়ি",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Ground floor",
+      "ar": "الطابق الأرضي",
+      "ur": "گراؤنڈ فلور",
+      "hi": "ग्राउंड फ्लोर",
+      "bn": "গ্রাউন্ড ফ্লোর",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Airport",
+      "ar": "مطار",
+      "ur": "ہوائی اڈہ",
+      "hi": "हवाई अड्डा",
+      "bn": "বিমানবন্দর",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Metro station",
+      "ar": "محطة المترو",
+      "ur": "میٹرو اسٹیشن",
+      "hi": "मेट्रो स्टेशन",
+      "bn": "মেট্রো স্টেশন",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Taxi",
+      "ar": "سيارة أجرة",
+      "ur": "ٹیکسی",
+      "hi": "टैक्सी",
+      "bn": "ট্যাক্সি",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Bank",
+      "ar": "بنك",
+      "ur": "بینک",
+      "hi": "बैंक",
+      "bn": "ব্যাংক",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Money transfer",
+      "ar": "تحويل الأموال",
+      "ur": "رقم بھیجنا",
+      "hi": "पैसे भेजें",
+      "bn": "টাকা পাঠানো",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Embassy",
+      "ar": "سفارة",
+      "ur": "سفارت خانہ",
+      "hi": "दूतावास",
+      "bn": "দূতাবাস",
+      "verified": false
+    },
+    {
+      "cat": "places_transport",
+      "en": "Labour office",
+      "ar": "مكتب العمل",
+      "ur": "لیبر آفس",
+      "hi": "श्रम कार्यालय",
+      "bn": "শ্রম অফিস",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Welcome",
+      "ar": "أهلاً وسهلاً",
+      "ur": "خوش آمدید",
+      "hi": "स्वागत है",
+      "bn": "স্বাগতম",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Thank you",
+      "ar": "شكراً",
+      "ur": "شکریہ",
+      "hi": "धन्यवाद",
+      "bn": "ধন্যবাদ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Please wait",
+      "ar": "يرجى الانتظار",
+      "ur": "براہ کرم انتظار کریں",
+      "hi": "कृपया प्रतीक्षा करें",
+      "bn": "অনুগ্রহ করে অপেক্ষা করুন",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Closed",
+      "ar": "مغلق",
+      "ur": "بند ہے",
+      "hi": "बंद है",
+      "bn": "বন্ধ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Now open",
+      "ar": "مفتوح",
+      "ur": "کھلا ہے",
+      "hi": "खुला है",
+      "bn": "খোলা আছে",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Ready",
+      "ar": "جاهز",
+      "ur": "تیار",
+      "hi": "तैयार",
+      "bn": "প্রস্তুত",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Busy",
+      "ar": "مشغول",
+      "ur": "مصروف",
+      "hi": "व्यस्त",
+      "bn": "ব্যস্ত",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Free",
+      "ar": "مجاني",
+      "ur": "مفت",
+      "hi": "मुफ़्त",
+      "bn": "বিনামূল্যে",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Price",
+      "ar": "السعر",
+      "ur": "قیمت",
+      "hi": "कीमत",
+      "bn": "দাম",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Total",
+      "ar": "المجموع",
+      "ur": "کل",
+      "hi": "कुल",
+      "bn": "মোট",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Cash",
+      "ar": "نقداً",
+      "ur": "نقد",
+      "hi": "नकद",
+      "bn": "নগদ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Card",
+      "ar": "بطاقة",
+      "ur": "کارڈ",
+      "hi": "कार्ड",
+      "bn": "কার্ড",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Receipt",
+      "ar": "إيصال",
+      "ur": "رسید",
+      "hi": "रसीद",
+      "bn": "রশিদ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "ID card",
+      "ar": "بطاقة الهوية",
+      "ur": "شناختی کارڈ",
+      "hi": "आईडी कार्ड",
+      "bn": "আইডি কার্ড",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Passport",
+      "ar": "جواز السفر",
+      "ur": "پاسپورٹ",
+      "hi": "पासपोर्ट",
+      "bn": "পাসপোর্ট",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Residence permit (Iqama)",
+      "ar": "الإقامة",
+      "ur": "اقامہ",
+      "hi": "इकामा",
+      "bn": "ইকামা",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Salary",
+      "ar": "الراتب",
+      "ur": "تنخواہ",
+      "hi": "वेतन",
+      "bn": "বেতন",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Contract",
+      "ar": "عقد",
+      "ur": "معاہدہ",
+      "hi": "अनुबंध",
+      "bn": "চুক্তি",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Signature",
+      "ar": "التوقيع",
+      "ur": "دستخط",
+      "hi": "हस्ताक्षर",
+      "bn": "স্বাক্ষর",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Date",
+      "ar": "التاريخ",
+      "ur": "تاریخ",
+      "hi": "तारीख",
+      "bn": "তারিখ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Name",
+      "ar": "الاسم",
+      "ur": "نام",
+      "hi": "नाम",
+      "bn": "নাম",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Phone number",
+      "ar": "رقم الهاتف",
+      "ur": "فون نمبر",
+      "hi": "फ़ोन नंबर",
+      "bn": "ফোন নম্বর",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Appointment",
+      "ar": "موعد",
+      "ur": "اپائنٹمنٹ",
+      "hi": "अपॉइंटमेंट",
+      "bn": "অ্যাপয়েন্টমেন্ট",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Today",
+      "ar": "اليوم",
+      "ur": "آج",
+      "hi": "आज",
+      "bn": "আজ",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Tomorrow",
+      "ar": "غداً",
+      "ur": "کل",
+      "hi": "कल",
+      "bn": "আগামীকাল",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Yesterday",
+      "ar": "أمس",
+      "ur": "گزشتہ کل",
+      "hi": "बीता हुआ कल",
+      "bn": "গতকাল",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Emergency",
+      "ar": "طوارئ",
+      "ur": "ایمرجنسی",
+      "hi": "इमरजेंसी",
+      "bn": "জরুরি অবস্থা",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Help",
+      "ar": "مساعدة",
+      "ur": "مدد",
+      "hi": "मदद",
+      "bn": "সাহায্য",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Emergency number",
+      "ar": "رقم الطوارئ",
+      "ur": "ایمرجنسی نمبر",
+      "hi": "आपातकालीन नंबर",
+      "bn": "জরুরি নম্বর",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Visa",
+      "ar": "تأشيرة",
+      "ur": "ویزا",
+      "hi": "वीज़ा",
+      "bn": "ভিসা",
+      "verified": false
+    },
+    {
+      "cat": "general",
+      "en": "Information",
+      "ar": "معلومات",
+      "ur": "معلومات",
+      "hi": "जानकारी",
+      "bn": "তথ্য",
+      "verified": false
+    }
+  ]
+}

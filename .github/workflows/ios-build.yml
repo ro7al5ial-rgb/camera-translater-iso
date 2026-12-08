@@ -1,0 +1,23 @@
+# Compiles the app on a GitHub macOS machine (no signing) to check that it builds.
+name: iOS build check
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          brew install xcodegen
+          pod --version || sudo gem install cocoapods
+      - name: Generate project & install pods
+        run: |
+          xcodegen generate
+          pod install --repo-update
+      - name: Build (unsigned)
+        run: |
+          xcodebuild -workspace ARTranslator.xcworkspace -scheme ARTranslator \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
