@@ -40,6 +40,16 @@ To publish on the App Store you need an Apple Developer account ($99/year).
 - **Arabic reading** needs an iOS version whose Vision framework supports Arabic. If it doesn't, the app says so instead of failing.
 - Changing the interface language takes effect immediately inside the app, as on Android.
 
+## Install without a Mac (free, Sideloadly)
+
+1. Download `ARTranslator.ipa` from the **latest** release:
+   https://github.com/ro7al5ial-rgb/camera-translater-iso/releases/tag/latest
+2. On a Windows PC, install **iTunes** and **iCloud** (the versions from apple.com, not the Microsoft Store), then **Sideloadly** (https://sideloadly.io).
+3. Connect the iPhone by cable, drag the `.ipa` into Sideloadly, enter your Apple ID, and press **Start**.
+4. On the iPhone: **Settings › General › VPN & Device Management**, then trust your Apple ID.
+   On iOS 16+ also turn on **Settings › Privacy & Security › Developer Mode** and restart.
+5. With a free Apple ID the app stops after 7 days: reinstall it the same way, or turn on Sideloadly's automatic refresh.
+
 ## Automatic build check (if you don't have a Mac)
 
 If you push this folder to a GitHub repository, `.github/workflows/ios-build.yml` builds the app on a GitHub

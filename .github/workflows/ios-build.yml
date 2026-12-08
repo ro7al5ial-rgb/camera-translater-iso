@@ -1,8 +1,12 @@
-# Compiles the app on a GitHub macOS machine (no signing) to check that it builds.
-name: iOS build check
+# Builds the app on a GitHub macOS machine (unsigned) and publishes ARTranslator.ipa
+# for sideloading with Sideloadly / AltStore (they sign it with your own Apple ID).
+name: iOS build
 on:
   push:
+    branches: [main]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: macos-15
@@ -20,4 +24,26 @@ jobs:
         run: |
           xcodebuild -workspace ARTranslator.xcworkspace -scheme ARTranslator \
             -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package IPA
+        run: |
+          APP=build/Build/Products/Release-iphoneos/ARTranslator.app
+          test -d "$APP"
+          rm -rf Payload && mkdir Payload
+          cp -R "$APP" Payload/
+          zip -qry ARTranslator.ipa Payload
+          ls -lh ARTranslator.ipa
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ARTranslator-ipa
+          path: ARTranslator.ipa
+      - name: Publish "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest -y --cleanup-tag || true
+          gh release create latest ARTranslator.ipa --target "${{ github.sha }}" \
+            --title "AR Translator (unsigned IPA)" \
+            --notes "Install with Sideloadly or AltStore using your Apple ID. Build: ${{ github.sha }}"
