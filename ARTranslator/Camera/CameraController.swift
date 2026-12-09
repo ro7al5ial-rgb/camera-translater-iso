@@ -42,7 +42,7 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
         defer { session.commitConfiguration() }
 
         if session.canSetSessionPreset(.hd1280x720) { session.sessionPreset = .hd1280x720 }
-        guard let dev = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back),
+        guard let dev = Self.bestBackCamera(),
               let input = try? AVCaptureDeviceInput(device: dev),
               session.canAddInput(input) else { return false }
         session.addInput(input)
@@ -60,17 +60,34 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
         do {
             try dev.lockForConfiguration()
             if dev.isFocusModeSupported(.continuousAutoFocus) { dev.focusMode = .continuousAutoFocus }
-            if dev.isSmoothAutoFocusSupported { dev.isSmoothAutoFocusEnabled = true }
+            // Smooth AF is meant for video recording; it makes refocusing slow and hesitant.
+            if dev.isSmoothAutoFocusSupported { dev.isSmoothAutoFocusEnabled = false }
+            // Multi-camera devices start at the ultra-wide lens (zoom 1). Zoom to the wide lens so
+            // the framing matches a normal camera; iOS still switches to ultra-wide (macro) up close.
+            if dev.deviceType == .builtInTripleCamera || dev.deviceType == .builtInDualWideCamera,
+               let wide = dev.virtualDeviceSwitchOverVideoZoomFactors.first {
+                dev.videoZoomFactor = min(max(CGFloat(truncating: wide), dev.minAvailableVideoZoomFactor),
+                                          dev.maxAvailableVideoZoomFactor)
+            }
             dev.unlockForConfiguration()
         } catch {}
 
-        // After a tap-to-focus, go back to continuous autofocus once the scene changes noticeably.
+        // After a tap-to-focus, keep tracking that point once the scene moves (see subjectAreaChanged).
         subjectObserver = NotificationCenter.default.addObserver(
             forName: AVCaptureDevice.subjectAreaDidChangeNotification, object: dev, queue: nil
         ) { [weak self] _ in
-            self?.sessionQueue.async { self?.resetToContinuousFocus() }
+            self?.sessionQueue.async { self?.subjectAreaChanged() }
         }
         return true
+    }
+
+    /// Prefers a multi-lens camera so close text (< ~20 cm) can be focused via automatic macro switching
+    /// (the plain wide lens on iPhone 13 Pro and later cannot focus that close).
+    private static func bestBackCamera() -> AVCaptureDevice? {
+        for type: AVCaptureDevice.DeviceType in [.builtInTripleCamera, .builtInDualWideCamera, .builtInWideAngleCamera] {
+            if let d = AVCaptureDevice.default(type, for: .video, position: .back) { return d }
+        }
+        return nil
     }
 
     // MARK: Orientation
@@ -133,17 +150,19 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
             }
             dev.isSubjectAreaChangeMonitoringEnabled = true
             dev.unlockForConfiguration()
+            lastTapFocus = CACurrentMediaTime()
         } catch {}
     }
 
-    private func resetToContinuousFocus() {
-        guard let dev = device else { return }
+    private var lastTapFocus: CFTimeInterval = 0
+
+    /// Handheld, this fires on the slightest shake. Don't jump back to the centre: keep the tapped
+    /// point but let focus follow it continuously, after the one-shot autofocus has had time to finish.
+    private func subjectAreaChanged() {
+        guard let dev = device, CACurrentMediaTime() - lastTapFocus > 1.5 else { return }
         do {
             try dev.lockForConfiguration()
-            let center = CGPoint(x: 0.5, y: 0.5)
-            if dev.isFocusPointOfInterestSupported { dev.focusPointOfInterest = center }
             if dev.isFocusModeSupported(.continuousAutoFocus) { dev.focusMode = .continuousAutoFocus }
-            if dev.isExposurePointOfInterestSupported { dev.exposurePointOfInterest = center }
             if dev.isExposureModeSupported(.continuousAutoExposure) { dev.exposureMode = .continuousAutoExposure }
             dev.isSubjectAreaChangeMonitoringEnabled = false
             dev.unlockForConfiguration()
