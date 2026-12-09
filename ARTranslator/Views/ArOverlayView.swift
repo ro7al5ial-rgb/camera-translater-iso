@@ -415,7 +415,12 @@ final class RoiOverlayView: UIView {
 }
 
 /// Hosts both overlays in one UIKit view so touches fall through correctly.
-final class OverlayContainerView: UIView {
+/// Taps on empty camera area (not on a card or the scan frame) are reported for tap-to-focus.
+final class OverlayContainerView: UIView, UIGestureRecognizerDelegate {
+    /// Point in this view's coordinates.
+    var onBackgroundTap: ((CGPoint) -> Void)?
+    private let focusRing = UIView()
+
     init(roi: RoiOverlayView, ar: ArOverlayView) {
         super.init(frame: .zero)
         backgroundColor = .clear
@@ -424,13 +429,52 @@ final class OverlayContainerView: UIView {
             v.autoresizingMask = [.flexibleWidth, .flexibleHeight]
             addSubview(v)
         }
+
+        focusRing.frame = CGRect(x: 0, y: 0, width: 76, height: 76)
+        focusRing.backgroundColor = .clear
+        focusRing.layer.borderColor = UIColor(red: 1, green: 0.84, blue: 0.2, alpha: 1).cgColor
+        focusRing.layer.borderWidth = 1.5
+        focusRing.layer.cornerRadius = 10
+        focusRing.isUserInteractionEnabled = false
+        focusRing.alpha = 0
+        addSubview(focusRing)
+
+        let tap = UITapGestureRecognizer(target: self, action: #selector(handleTap(_:)))
+        tap.delegate = self
+        tap.cancelsTouchesInView = false
+        addGestureRecognizer(tap)
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
 
     override func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
-        let v = super.hitTest(point, with: event)
-        return v === self ? nil : v
+        guard isUserInteractionEnabled, !isHidden, self.point(inside: point, with: event) else { return nil }
+        // Cards / scan frame win; empty area is ours (for tap-to-focus).
+        return super.hitTest(point, with: event) ?? self
+    }
+
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+        touch.view === self
+    }
+
+    @objc private func handleTap(_ g: UITapGestureRecognizer) {
+        guard g.state == .ended else { return }
+        onBackgroundTap?(g.location(in: self))
+    }
+
+    func showFocusIndicator(at p: CGPoint) {
+        bringSubviewToFront(focusRing)
+        focusRing.layer.removeAllAnimations()
+        focusRing.center = p
+        focusRing.alpha = 1
+        focusRing.transform = CGAffineTransform(scaleX: 1.45, y: 1.45)
+        UIView.animate(withDuration: 0.22, delay: 0, options: [.curveEaseOut]) {
+            self.focusRing.transform = .identity
+        } completion: { _ in
+            UIView.animate(withDuration: 0.35, delay: 0.7, options: [.curveEaseIn]) {
+                self.focusRing.alpha = 0
+            }
+        }
     }
 }
 

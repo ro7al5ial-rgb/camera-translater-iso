@@ -43,6 +43,8 @@ final class MainViewModel: ObservableObject {
     @Published var showSettings = false
 
     private var capturedImage: CGImage?
+    /// Size of the frozen photo while in photo mode (live frames may rotate meanwhile).
+    private var photoSize: CGSize?
     private var imageSize = CGSize(width: 720, height: 1280)
     private var viewSize = CGSize(width: 390, height: 844)
     private var configReady = false
@@ -51,7 +53,7 @@ final class MainViewModel: ObservableObject {
     private var toastTask: Task<Void, Never>?
     private let tts = TtsManager()
 
-    private var geometry: FrameGeometry { FrameGeometry(imageSize: imageSize, viewSize: viewSize) }
+    private var geometry: FrameGeometry { FrameGeometry(imageSize: photoSize ?? imageSize, viewSize: viewSize) }
 
     init() {
         overlayContainer = OverlayContainerView(roi: roiOverlay, ar: arOverlay)
@@ -76,6 +78,7 @@ final class MainViewModel: ObservableObject {
         pipeline.onFrameSize = { [weak self] size in
             Task { @MainActor in self?.frameSizeChanged(size) }
         }
+        overlayContainer.onBackgroundTap = { [weak self] p in self?.tapToFocus(at: p) }
         let pipeline = self.pipeline
         camera.onFrame = { pb in pipeline.handle(pb) }
     }
@@ -118,13 +121,28 @@ final class MainViewModel: ObservableObject {
 
     func setViewSize(_ size: CGSize) {
         guard size.width > 0, size.height > 0 else { return }
+        let rotated = (size.width > size.height) != (viewSize.width > viewSize.height)
         viewSize = size
         updateGeometryInPipeline()
+        if rotated { orientationChanged() }
     }
 
     private func frameSizeChanged(_ size: CGSize) {
+        let rotated = (size.width > size.height) != (imageSize.width > imageSize.height)
         imageSize = size
         updateGeometryInPipeline()
+        if rotated { orientationChanged() }
+    }
+
+    /// Portrait <-> landscape: old card positions are meaningless, start the scene over.
+    private func orientationChanged() {
+        selected = nil
+        pipeline.invalidateScene()
+        if isPhotoMode {
+            reprocessCapturedPhoto()
+        } else {
+            arOverlay.clearAll()
+        }
     }
 
     private func updateGeometryInPipeline() {
@@ -183,6 +201,15 @@ final class MainViewModel: ObservableObject {
                 if !ok { self.status = StatusMessage(key: "status_camera_error") }
             }
         }
+    }
+
+    // MARK: Focus
+
+    private func tapToFocus(at p: CGPoint) {
+        guard cameraState == .running, !isPhotoMode, let preview = camera.previewView else { return }
+        // convert() accounts for the preview's mirror transform.
+        camera.focus(atPreviewPoint: overlayContainer.convert(p, to: preview))
+        overlayContainer.showFocusIndicator(at: p)
     }
 
     // MARK: Models
@@ -325,6 +352,8 @@ final class MainViewModel: ObservableObject {
             return
         }
         capturedImage = image
+        photoSize = CGSize(width: image.width, height: image.height)
+        updateGeometryInPipeline()
         isPhotoMode = true
         isPaused = true
         pipeline.update {
@@ -382,6 +411,8 @@ final class MainViewModel: ObservableObject {
         isPhotoMode = false
         isPaused = false
         capturedImage = nil
+        photoSize = nil
+        updateGeometryInPipeline()
         displayedPhoto = nil
         selected = nil
         pipeline.update {

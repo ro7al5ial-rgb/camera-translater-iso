@@ -1,13 +1,21 @@
 import AVFoundation
 import SwiftUI
 
-/// Replaces CameraX: back camera at 1280x720, upright (portrait) YUV frames, latest-frame-only delivery.
+/// Replaces CameraX: back camera at 1280x720, YUV frames kept upright for the current
+/// interface orientation (portrait or landscape), latest-frame-only delivery, tap-to-focus.
 final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDelegate, @unchecked Sendable {
     let session = AVCaptureSession()
     private let sessionQueue = DispatchQueue(label: "camera.session")
     private let videoQueue = DispatchQueue(label: "camera.frames", qos: .userInitiated)
     private var device: AVCaptureDevice?
+    private var videoOutput: AVCaptureVideoDataOutput?
     private var configured = false
+    /// Interface orientation the frames should be upright for (touched on the session queue only).
+    private var orientation: UIInterfaceOrientation = .portrait
+    private var subjectObserver: NSObjectProtocol?
+
+    /// The on-screen preview, so taps can be converted to device coordinates.
+    weak var previewView: PreviewUIView?
 
     /// Called on the camera queue for every frame.
     var onFrame: (@Sendable (CVPixelBuffer) -> Void)?
@@ -19,6 +27,7 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
             if !self.configured { self.configured = self.configure() }
             if self.configured && !self.session.isRunning { self.session.startRunning() }
             completion(self.configured)
+            DispatchQueue.main.async { self.previewView?.applyOrientation() }
         }
     }
 
@@ -45,14 +54,8 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
         output.setSampleBufferDelegate(self, queue: videoQueue)
         guard session.canAddOutput(output) else { return false }
         session.addOutput(output)
-
-        if let conn = output.connection(with: .video) {
-            if #available(iOS 17.0, *) {
-                if conn.isVideoRotationAngleSupported(90) { conn.videoRotationAngle = 90 }
-            } else if conn.isVideoOrientationSupported {
-                conn.videoOrientation = .portrait
-            }
-        }
+        videoOutput = output
+        if let conn = output.connection(with: .video) { Self.rotate(conn, to: orientation) }
 
         do {
             try dev.lockForConfiguration()
@@ -60,7 +63,91 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
             if dev.isSmoothAutoFocusSupported { dev.isSmoothAutoFocusEnabled = true }
             dev.unlockForConfiguration()
         } catch {}
+
+        // After a tap-to-focus, go back to continuous autofocus once the scene changes noticeably.
+        subjectObserver = NotificationCenter.default.addObserver(
+            forName: AVCaptureDevice.subjectAreaDidChangeNotification, object: dev, queue: nil
+        ) { [weak self] _ in
+            self?.sessionQueue.async { self?.resetToContinuousFocus() }
+        }
         return true
+    }
+
+    // MARK: Orientation
+
+    /// Rotation that makes the back-camera image upright for an interface orientation.
+    static func rotationAngle(for o: UIInterfaceOrientation) -> CGFloat {
+        switch o {
+        case .landscapeRight: return 0
+        case .landscapeLeft: return 180
+        case .portraitUpsideDown: return 270
+        default: return 90
+        }
+    }
+
+    static func rotate(_ conn: AVCaptureConnection, to o: UIInterfaceOrientation) {
+        if #available(iOS 17.0, *) {
+            let angle = rotationAngle(for: o)
+            if conn.isVideoRotationAngleSupported(angle) { conn.videoRotationAngle = angle }
+        } else if conn.isVideoOrientationSupported,
+                  let vo = AVCaptureVideoOrientation(rawValue: o.rawValue) {
+            // UIInterfaceOrientation and AVCaptureVideoOrientation share raw values.
+            conn.videoOrientation = vo
+        }
+    }
+
+    /// Re-orients the analysed frames; the pipeline picks up the new frame size by itself.
+    func setInterfaceOrientation(_ o: UIInterfaceOrientation) {
+        guard o != .unknown else { return }
+        sessionQueue.async {
+            guard o != self.orientation else { return }
+            self.orientation = o
+            if let conn = self.videoOutput?.connection(with: .video) { Self.rotate(conn, to: o) }
+        }
+    }
+
+    // MARK: Focus
+
+    /// Focus and expose at a point given in the preview view's own coordinates.
+    func focus(atPreviewPoint p: CGPoint) {
+        guard let pv = previewView else { return }
+        let devicePoint = pv.previewLayer.captureDevicePointConverted(fromLayerPoint: p)
+        sessionQueue.async { self.focus(atDevicePoint: devicePoint) }
+    }
+
+    private func focus(atDevicePoint p: CGPoint) {
+        guard let dev = device else { return }
+        do {
+            try dev.lockForConfiguration()
+            if dev.isFocusPointOfInterestSupported {
+                dev.focusPointOfInterest = p
+                if dev.isFocusModeSupported(.autoFocus) {
+                    dev.focusMode = .autoFocus
+                } else if dev.isFocusModeSupported(.continuousAutoFocus) {
+                    dev.focusMode = .continuousAutoFocus
+                }
+            }
+            if dev.isExposurePointOfInterestSupported {
+                dev.exposurePointOfInterest = p
+                if dev.isExposureModeSupported(.continuousAutoExposure) { dev.exposureMode = .continuousAutoExposure }
+            }
+            dev.isSubjectAreaChangeMonitoringEnabled = true
+            dev.unlockForConfiguration()
+        } catch {}
+    }
+
+    private func resetToContinuousFocus() {
+        guard let dev = device else { return }
+        do {
+            try dev.lockForConfiguration()
+            let center = CGPoint(x: 0.5, y: 0.5)
+            if dev.isFocusPointOfInterestSupported { dev.focusPointOfInterest = center }
+            if dev.isFocusModeSupported(.continuousAutoFocus) { dev.focusMode = .continuousAutoFocus }
+            if dev.isExposurePointOfInterestSupported { dev.exposurePointOfInterest = center }
+            if dev.isExposureModeSupported(.continuousAutoExposure) { dev.exposureMode = .continuousAutoExposure }
+            dev.isSubjectAreaChangeMonitoringEnabled = false
+            dev.unlockForConfiguration()
+        } catch {}
     }
 
     @discardableResult
@@ -85,17 +172,37 @@ final class CameraController: NSObject, AVCaptureVideoDataOutputSampleBufferDele
 final class PreviewUIView: UIView {
     override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
     var previewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
+    weak var camera: CameraController?
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        applyOrientation()
+    }
+
+    override func didMoveToWindow() {
+        super.didMoveToWindow()
+        applyOrientation()
+    }
+
+    /// Keeps the preview and the analysed frames upright for the current interface orientation.
+    func applyOrientation() {
+        guard let o = window?.windowScene?.interfaceOrientation, o != .unknown else { return }
+        if let conn = previewLayer.connection { CameraController.rotate(conn, to: o) }
+        camera?.setInterfaceOrientation(o)
+    }
 }
 
 struct CameraPreview: UIViewRepresentable {
-    let session: AVCaptureSession
+    let camera: CameraController
     let mirrored: Bool
 
     func makeUIView(context: Context) -> PreviewUIView {
         let v = PreviewUIView()
         v.backgroundColor = .black
-        v.previewLayer.session = session
+        v.camera = camera
+        v.previewLayer.session = camera.session
         v.previewLayer.videoGravity = .resizeAspectFill
+        camera.previewView = v
         return v
     }
 

@@ -55,7 +55,7 @@ struct MainView: View {
     private var cameraLayer: some View {
         GeometryReader { geo in
             ZStack {
-                CameraPreview(session: vm.camera.session, mirrored: vm.isMirrored)
+                CameraPreview(camera: vm.camera, mirrored: vm.isMirrored)
                 if vm.isPhotoMode, let photo = vm.displayedPhoto {
                     Image(uiImage: photo)
                         .resizable()
